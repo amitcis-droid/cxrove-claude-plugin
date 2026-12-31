@@ -1,17 +1,8 @@
-# CXRove Plugin for Claude
+# CXRove Claude Plugin (v1.1.0)
 
-Manage AI voice and omnichannel support agents, audit call quality, and keep customer support knowledge bases accurate directly from Claude.
+Official Claude plugin for **CXRove** (`https://www.cxrove.com`), connected to `https://app.cxrove.com/api/mcp` (13 annotated OAuth 2.1 MCP tools).
 
-## What This Plugin Does
-
-This plugin pairs the official remote CXRove MCP connector (`https://app.cxrove.com/api/mcp`) with structured operational skills and slash commands for customer support teams. It helps Claude inspect configured voice and chat agents, review recent call logs and transcripts, pinpoint knowledge base gaps, and draft safe configuration updates with explicit human confirmation before any write action runs.
-
-## How to Use It
-
-1. Install the plugin and connect your CXRove workspace under **Connectors** using OAuth 2.1 sign-in.
-2. Ask Claude to review recent calls, diagnose escalations, check agent instructions, or search your CXRove knowledge bases.
-3. Run `/cxrove:audit-calls` to generate a call quality and deflection summary, or `/cxrove:kb-gap-check` to find unanswered customer questions and draft knowledge base updates.
-
-## Data and Privacy
-
-When you connect the bundled CXRove connector and invoke its tools, Claude sends your requested queries and approved workspace updates to your CXRove account at `https://app.cxrove.com/api/mcp` over HTTPS using OAuth 2.1 authorization. This plugin contains only Markdown instructions and connector metadata; it stores no user data locally and sends no data to any third-party service outside your connected CXRove workspace. For details, see the [CXRove Privacy Policy](https://www.cxrove.com/privacy) and [MCP Guide](https://www.cxrove.com/mcp-guide).
+## MCP Tools
+- **Read (`workspace:read`):** `list_agents`, `get_agent_detail`, `list_calls`, `get_call_detail`, `list_phone_numbers`, `search_knowledge`, `list_knowledge`, `get_billing_summary`, `list_credit_ledger`.
+- **Write (explicit consent & credits):** `add_knowledge`, `send_ai_email` (optional OpenAI/Google Gemini drafting when `ai_draft=true`), `send_sms`, `place_outbound_call`.
+- **AI & Recording Disclosures:** Every outbound AI voice call opens by announcing an AI assistant is calling on behalf of the business and plays an automated call recording notice before recording begins; all recorded calls inform callers of recording at call start. Claude must show exact recipient, consent, and credit details and wait for explicit user approval before calling write tools.
