@@ -1,0 +1,11 @@
+{
+  "name": "cxrove",
+  "displayName": "CXRove",
+  "version": "1.0.0",
+  "description": "Manage CXRove AI voice and omnichannel support agents, audit call transcripts and deflection quality, and maintain knowledge bases using the CXRove MCP connector.",
+  "author": {
+    "name": "CXRove",
+    "url": "https://www.cxrove.com"
+  },
+  "license": "MIT"
+}
