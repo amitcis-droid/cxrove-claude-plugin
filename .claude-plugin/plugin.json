@@ -7,5 +7,19 @@
     "name": "CXRove",
     "url": "https://www.cxrove.com"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "homepage": "https://www.cxrove.com",
+  "repository": "https://github.com/amitcis-droid/cxrove-claude-plugin",
+  "documentationUrl": "https://www.cxrove.com/mcp-guide",
+  "supportUrl": "https://www.cxrove.com/contact",
+  "privacyPolicyUrl": "https://www.cxrove.com/privacy",
+  "termsOfServiceUrl": "https://www.cxrove.com/terms",
+  "keywords": [
+    "voice-ai",
+    "customer-support",
+    "call-center",
+    "mcp",
+    "knowledge-base"
+  ]
 }
